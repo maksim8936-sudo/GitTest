@@ -1,0 +1,5 @@
+.vscode/
+.env
+error.log
+lastFile.txt
+token.js
